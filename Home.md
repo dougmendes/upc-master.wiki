@@ -27,7 +27,8 @@ Read the pages in order the first time. Each one builds on the previous ones.
 | 7 | [Textures, Sampling and Mipmaps](Textures-Sampling-and-Mipmaps) | Loading images, mip chains, uploading to the GPU, SRVs, samplers |
 | 8 | [Debug Draw and ImGui](Debug-Draw-and-ImGui) | Immediate mode GUI, the editor window, the grid and axis |
 | 9 | [Tooling, Build and Debugging](Tooling-Build-and-Debugging) | The Visual Studio project, shader compilation, debug layer, leak detection, formatting, releases |
-| 10 | [Glossary](Glossary) | Every acronym and term in one place |
+| 10 | [Shared Data Headers](Shared-Data-Headers) | Constant buffer layout, padding, transforms, separating editor and GPU data |
+| 11 | [Glossary](Glossary) | Every acronym and term in one place |
 
 ## The engine in one picture
 
